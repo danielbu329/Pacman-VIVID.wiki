@@ -7,10 +7,10 @@
 200 Steps per Revolution (1.8 deg per step)
 
 Code: 
-int dirPin = 8;
-int stepperPin = 7;
-void setup() {
- pinMode(dirPin, OUTPUT);
+int dirPin = 8;  
+int stepperPin = 7;  
+void setup() {  
+ pinMode(dirPin, OUTP UT);
  pinMode(stepperPin, OUTPUT);
 }
  void step(boolean dir,int steps){
