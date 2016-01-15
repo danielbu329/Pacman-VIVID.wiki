@@ -1,6 +1,10 @@
 ![](http://www.geeetech.com/wiki/images/thumb/9/98/A4988_5.jpg/750px-A4988_5.jpg)
 
 
+Blue = 2B
+Red = 2A
+Green = 1A
+Black = 1B
 
 (8 VMOT & 7 GND) connects to motor supply voltage of (8-35V)
 
